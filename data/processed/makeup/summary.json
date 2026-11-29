@@ -1,0 +1,279 @@
+{
+  "category": "makeup",
+  "funnel": {
+    "all_products": 8494,
+    "makeup_listings": 2506,
+    "after_removing_tools_sets_palettes": 2054,
+    "has_ingredients_and_price": 1982,
+    "parse_status_counts": {
+      "ok": 1757,
+      "multi_formula": 164,
+      "shades_merged": 53,
+      "too_short": 8
+    },
+    "single_clean_formula": 1810,
+    "spelling_variants_merged": 126,
+    "broken_names_rejoined": 36,
+    "glued_names_split": 51,
+    "slash_names_resolved": 83,
+    "unique_ingredient_names": 2764,
+    "has_parsed_size": 1587
+  },
+  "similarity": {
+    "method": "order-aware weighted Jaccard with idf",
+    "alpha": 0.75,
+    "dupe_min": 0.55,
+    "close_min": 0.45
+  },
+  "dupes": {
+    "dupe_tier_pairs": 175,
+    "close_match_pairs": 111,
+    "dupe_tier_saving_money": 142,
+    "median_savings_dupe_tier": 0.2857142857142857,
+    "dupe_tier_same_parent_company": 35,
+    "unlabeled_dupe_tier_pairs": 139,
+    "labeled_dupe_tier_pairs": 36,
+    "dupe_tier_precision": 0.8888888888888888,
+    "dupe_tier_precision_ci95": [
+      0.7468487098496367,
+      0.9559343109125816
+    ],
+    "confirmed_dupes": 32,
+    "confirmed_median_savings": 0.28879999999999995,
+    "confirmed_savings_range": [
+      0.024761904761904763,
+      0.7348484848484849
+    ],
+    "confirmed_same_parent_company": 6,
+    "confirmed_price_basis_counts": {
+      "per ml": 19,
+      "per g": 7,
+      "sticker price": 6
+    },
+    "tier_vs_hand_labels": [
+      {
+        "tier": "close match",
+        "dupe": 3,
+        "similar": 5,
+        "different": 0,
+        "pairs_in_tier": 111,
+        "labeled": 8,
+        "share_labeled_dupe": 0.375
+      },
+      {
+        "tier": "dupe",
+        "dupe": 32,
+        "similar": 3,
+        "different": 0,
+        "pairs_in_tier": 175,
+        "labeled": 35,
+        "share_labeled_dupe": 0.9142857142857143
+      }
+    ]
+  },
+  "popular": {
+    "top_n": 100,
+    "with_dupe_or_close_match": 14,
+    "with_dupe_tier_match": 12,
+    "dupe_tier_confirmed": 12,
+    "confirmed_median_savings": 0.31919294052762204,
+    "confirmed_same_parent_company": 0
+  },
+  "families": {
+    "families_with_2plus_products": 321,
+    "cross_brand_families": 81,
+    "cross_brand_same_parent": 18
+  },
+  "validation": {
+    "synthetic": [
+      {
+        "method": "jaccard (order-blind)",
+        "noisy_copy_found_first": 0.998,
+        "noisy_copy_mrr": 0.9985,
+        "noisy_copy_mean_score": 0.8340578927615416,
+        "shuffled_copy_mean_score": 1.0,
+        "gap_noisy_minus_shuffled": -0.16264623726877947,
+        "same_product_pairs_median_score": 0.9375
+      },
+      {
+        "method": "tf-idf cosine (order-blind)",
+        "noisy_copy_found_first": 0.994,
+        "noisy_copy_mrr": 0.9965,
+        "noisy_copy_mean_score": 0.8986875667499483,
+        "shuffled_copy_mean_score": 1.0,
+        "gap_noisy_minus_shuffled": -0.09870131592365505,
+        "same_product_pairs_median_score": 0.9682458365518546
+      },
+      {
+        "method": "weighted jaccard, alpha=0.0",
+        "noisy_copy_found_first": 0.994,
+        "noisy_copy_mrr": 0.9965,
+        "noisy_copy_mean_score": 0.8267036117422669,
+        "shuffled_copy_mean_score": 1.0,
+        "gap_noisy_minus_shuffled": -0.17017060586232735,
+        "same_product_pairs_median_score": 0.9375
+      },
+      {
+        "method": "weighted jaccard, alpha=0.25",
+        "noisy_copy_found_first": 0.996,
+        "noisy_copy_mrr": 0.9975,
+        "noisy_copy_mean_score": 0.8391674364157958,
+        "shuffled_copy_mean_score": 0.7944428275708287,
+        "gap_noisy_minus_shuffled": 0.04786139058063743,
+        "same_product_pairs_median_score": 0.9172504353540369
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5",
+        "noisy_copy_found_first": 0.998,
+        "noisy_copy_mrr": 0.9985,
+        "noisy_copy_mean_score": 0.8547904371166257,
+        "shuffled_copy_mean_score": 0.6110165346496672,
+        "gap_noisy_minus_shuffled": 0.24673840950388126,
+        "same_product_pairs_median_score": 0.8937248822288666
+      },
+      {
+        "method": "weighted jaccard, alpha=0.75",
+        "noisy_copy_found_first": 0.998,
+        "noisy_copy_mrr": 0.9985,
+        "noisy_copy_mean_score": 0.8729331413397481,
+        "shuffled_copy_mean_score": 0.4552866451003297,
+        "gap_noisy_minus_shuffled": 0.42029836791752573,
+        "same_product_pairs_median_score": 0.8811987815720115
+      },
+      {
+        "method": "weighted jaccard, alpha=1.0",
+        "noisy_copy_found_first": 0.998,
+        "noisy_copy_mrr": 0.9985,
+        "noisy_copy_mean_score": 0.8923722186639914,
+        "shuffled_copy_mean_score": 0.3304496298681121,
+        "gap_noisy_minus_shuffled": 0.5641926931117137,
+        "same_product_pairs_median_score": 0.8890009921221441
+      },
+      {
+        "method": "weighted jaccard, alpha=1.5",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.9288771293401068,
+        "shuffled_copy_mean_score": 0.1682877038285957,
+        "gap_noisy_minus_shuffled": 0.7621355011751755,
+        "same_product_pairs_median_score": 0.9195331006253832
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5, no idf",
+        "noisy_copy_found_first": 0.996,
+        "noisy_copy_mrr": 0.9975,
+        "noisy_copy_mean_score": 0.8644353024482143,
+        "shuffled_copy_mean_score": 0.6110165346496672,
+        "gap_noisy_minus_shuffled": 0.25674139346731517,
+        "same_product_pairs_median_score": 0.8937248822288666
+      }
+    ],
+    "meta": {
+      "n_noisy_samples": 500,
+      "n_shuffle_samples": 150,
+      "n_same_product_pairs": 33,
+      "seed": 7
+    },
+    "hand_label_auc": [
+      {
+        "method": "jaccard (order-blind)",
+        "auc_dupe_vs_rest": 0.8122605363984674,
+        "auc_dupe_or_similar_vs_different": 1.0,
+        "n_pairs": 65
+      },
+      {
+        "method": "tf-idf cosine (order-blind)",
+        "auc_dupe_vs_rest": 0.8390804597701149,
+        "auc_dupe_or_similar_vs_different": 1.0,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=0.0",
+        "auc_dupe_vs_rest": 0.8323754789272031,
+        "auc_dupe_or_similar_vs_different": 1.0,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=0.25",
+        "auc_dupe_vs_rest": 0.8630268199233717,
+        "auc_dupe_or_similar_vs_different": 1.0,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5",
+        "auc_dupe_vs_rest": 0.8888888888888888,
+        "auc_dupe_or_similar_vs_different": 1.0,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=0.75",
+        "auc_dupe_vs_rest": 0.9022988505747127,
+        "auc_dupe_or_similar_vs_different": 0.921875,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=1.0",
+        "auc_dupe_vs_rest": 0.9061302681992337,
+        "auc_dupe_or_similar_vs_different": 0.765625,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=1.5",
+        "auc_dupe_vs_rest": 0.8697318007662834,
+        "auc_dupe_or_similar_vs_different": 0.5625,
+        "n_pairs": 65
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5, no idf",
+        "auc_dupe_vs_rest": 0.8831417624521073,
+        "auc_dupe_or_similar_vs_different": 1.0,
+        "n_pairs": 65
+      }
+    ],
+    "n_hand_labels": 65,
+    "hand_label_counts": {
+      "dupe": 36,
+      "similar": 27,
+      "suspect": 1,
+      "different": 1
+    }
+  },
+  "stats": {
+    "similarity_vs_price": {
+      "n_pairs": 40856,
+      "spearman_rho": -0.14855048134483492,
+      "perm_p_value": 0.001,
+      "n_perm": 999,
+      "median_price_ratio_all_pairs": 1.5555555555555556,
+      "median_price_ratio_dupe_pairs": 1.4044943820224718,
+      "n_dupe_level_pairs": 147
+    },
+    "price_drivers_r2": [
+      {
+        "model": "product type only",
+        "cv_r2_mean": 0.6735864911245518,
+        "cv_r2_sd": 0.052629990686888166,
+        "n_products": 755
+      },
+      {
+        "model": "type + formula (ingredients, actives, list length)",
+        "cv_r2_mean": 0.6941030462635186,
+        "cv_r2_sd": 0.04848810414362272,
+        "n_products": 755
+      },
+      {
+        "model": "type + brand",
+        "cv_r2_mean": 0.7287675217726616,
+        "cv_r2_sd": 0.031342389568640314,
+        "n_products": 755
+      },
+      {
+        "model": "type + brand + formula",
+        "cv_r2_mean": 0.739888507284352,
+        "cv_r2_sd": 0.044060557705224476,
+        "n_products": 755
+      }
+    ],
+    "active_premiums": []
+  }
+}

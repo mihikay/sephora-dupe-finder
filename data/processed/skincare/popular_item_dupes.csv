@@ -1,0 +1,2 @@
+popularity_rank,a_loves,tier,similarity,hand_label,product_type,a_id,a_brand,a_name,a_price,a_size,b_id,b_brand,b_name,b_price,b_size,price_basis,savings_pct,saves_money,top5_overlap,actives_kept,actives_missing,identical_list,same_parent_company
+13,359649,close match,0.35745927679936834,dupe,lip care,P455936,Summer Fridays,Lip Butter Balm,24.0,.5 oz/ 15 g,P420652,LANEIGE,Lip Sleeping Mask Intense Hydration with Vitamin C,24.0,0.7 oz/ 20 g,per g,0.2500000000000001,True,5,1.0,,False,False

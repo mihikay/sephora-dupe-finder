@@ -1,0 +1,15 @@
+family,n_products,n_brands,brands,product_types,example_products,min_price,max_price,price_per_unit_spread,same_parent_company
+308,5,2,"CLINIQUE, Estée Lauder","cleanser, mini",CLINIQUE: Take The Day Off Cleansing Balm Makeup Remover | CLINIQUE: Mini Take The Day Off Cleansing Balm Makeup Remover | CLINIQUE: Take The Day Off Charcoal Cleansing Balm Makeup Remover | CLINIQUE: Mini Take The Day Off Charcoal Cleansing Balm Makeup Remover,14.0,48.0,2.1337126600284497,True
+211,3,2,"CAY SKIN, Supergoop!","mini, sunscreen",CAY SKIN: Isle Body Oil SPF 30 with Sea Moss and Squalane | Supergoop!: Glow Oil Body Sunscreen SPF 50 PA++++ | Supergoop!: Mini Glow Oil SPF 50 PA++++,15.0,38.0,1.9473684210526316,False
+213,3,2,"HABIT, Supergoop!","mini, sunscreen",HABIT: N°41 Facial Sunscreen Mist with SPF 41 | Supergoop!: Mini (Re) Setting Refreshing Mist SPF 40 | Supergoop!: (Re) Setting Refreshing Mist SPF 40,20.0,34.0,3.3171163202122953,False
+967,3,2,"IT Cosmetics, Kiehl's Since 1851","mini, serum",IT Cosmetics: Bye Bye Dark Spots 4% Niacinamide Serum | Kiehl's Since 1851: Clearly Corrective Dark Spot Correcting Serum | Kiehl's Since 1851: Mini Clearly Corrective Dark Spot Correcting Serum,29.0,65.0,2.413793103448276,True
+172,2,2,"The INKEY List, The Ordinary",serum,The INKEY List: Vitamin C Brightening Cream | The Ordinary: Vitamin C Suspension 30% in Silicone,8.3,10.99,1.3240963855421688,False
+226,2,2,"Shiseido, WASO","moisturizer, sunscreen",Shiseido: Urban Environment Fresh-Moisture Sunscreen Broad-Spectrum SPF 42 | WASO: SHIKULIME Color Control Oil-Free Moisturizer SPF 30,36.0,38.0,1.0555555555555556,True
+323,2,2,"Kate Somerville, Mario Badescu",serum,Kate Somerville: EradiKate Acne Treatment | Mario Badescu: Drying Lotion,17.0,28.0,,False
+490,2,2,"CLINIQUE, Origins","cleanser, peel/exfoliant",CLINIQUE: Charcoal Face Wash | Origins: GinZing Refreshing Scrub Cleanser,26.5,27.0,1.3584905660377358,True
+673,2,2,"LANEIGE, innisfree",cleanser,innisfree: Volcanic Pore Clearing Facial Cleanser with AHA + BHA | LANEIGE: Water Bank Cleansing Foam,14.0,25.0,,True
+755,2,2,"CLINIQUE, Origins","moisturizer, serum",CLINIQUE: Smart Night Clinical MD Multi-Dimensional Repair Treatment Retinol Serum | Origins: Plantscription Retinol Night Moisturizer,73.0,74.0,1.0136986301369864,True
+924,2,2,"IT Cosmetics, Kiehl's Since 1851",serum,IT Cosmetics: Bye Bye Pores 10% Glycolic Acid Serum | Kiehl's Since 1851: Ultra Pure High-Potency 9.8% Glycolic Acid Serum,29.0,35.0,1.206896551724138,True
+983,2,2,"IT Cosmetics, Kiehl's Since 1851",toner/essence,IT Cosmetics: Bye Bye Pores Leave-On Solution Pore-Refining Toner | Kiehl's Since 1851: Rare Earth Pore Refining Tonic,25.0,34.0,1.7,True
+1275,2,2,"IT Cosmetics, Lancôme",eye care,IT Cosmetics: Bye Bye Under Eye Brightening Eye Cream for Dark Circles | Lancôme: Rénergie Lift Multi-Action Ultra Dark Circle Correcting Eye Cream,49.5,82.0,,True
+1414,2,2,"Biossance, REN Clean Skincare","moisturizer, serum",Biossance: Squalane + 10% Lactic Acid Resurfacing Serum | REN Clean Skincare: Overnight Glow Dark Spot Sleeping Cream,55.0,65.0,1.9696969696969695,False

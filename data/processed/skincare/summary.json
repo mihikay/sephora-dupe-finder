@@ -1,0 +1,457 @@
+{
+  "category": "skincare",
+  "funnel": {
+    "all_products": 8494,
+    "skincare_listings": 2518,
+    "after_removing_kits_tools_supplements": 2158,
+    "has_ingredients_and_price": 2106,
+    "parse_status_counts": {
+      "ok": 2057,
+      "multi_formula": 34,
+      "too_short": 15
+    },
+    "single_clean_formula": 2057,
+    "spelling_variants_merged": 211,
+    "broken_names_rejoined": 53,
+    "glued_names_split": 60,
+    "slash_names_resolved": 106,
+    "unique_ingredient_names": 4384,
+    "has_parsed_size": 1916
+  },
+  "similarity": {
+    "method": "order-aware weighted Jaccard with idf",
+    "alpha": 0.75,
+    "dupe_min": 0.45,
+    "close_min": 0.35
+  },
+  "dupes": {
+    "dupe_tier_pairs": 12,
+    "close_match_pairs": 19,
+    "dupe_tier_saving_money": 12,
+    "median_savings_dupe_tier": 0.42588235294117643,
+    "dupe_tier_same_parent_company": 8,
+    "unlabeled_dupe_tier_pairs": 0,
+    "labeled_dupe_tier_pairs": 12,
+    "dupe_tier_precision": 0.9166666666666666,
+    "dupe_tier_precision_ci95": [
+      0.6461140782014047,
+      0.9851352905492264
+    ],
+    "confirmed_dupes": 11,
+    "confirmed_median_savings": 0.4117647058823529,
+    "confirmed_savings_range": [
+      0.11739864864864868,
+      0.6985333333333333
+    ],
+    "confirmed_same_parent_company": 7,
+    "confirmed_price_basis_counts": {
+      "per ml": 8,
+      "sticker price": 3
+    },
+    "tier_vs_hand_labels": [
+      {
+        "tier": "close match",
+        "dupe": 6,
+        "similar": 12,
+        "different": 1,
+        "pairs_in_tier": 19,
+        "labeled": 19,
+        "share_labeled_dupe": 0.3157894736842105
+      },
+      {
+        "tier": "dupe",
+        "dupe": 11,
+        "similar": 1,
+        "different": 0,
+        "pairs_in_tier": 12,
+        "labeled": 12,
+        "share_labeled_dupe": 0.9166666666666666
+      }
+    ]
+  },
+  "popular": {
+    "top_n": 100,
+    "with_dupe_or_close_match": 1,
+    "with_dupe_tier_match": 0,
+    "dupe_tier_confirmed": 0,
+    "confirmed_median_savings": null,
+    "confirmed_same_parent_company": 0
+  },
+  "families": {
+    "families_with_2plus_products": 331,
+    "cross_brand_families": 14,
+    "cross_brand_same_parent": 9
+  },
+  "validation": {
+    "synthetic": [
+      {
+        "method": "jaccard (order-blind)",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.8761571397646964,
+        "shuffled_copy_mean_score": 1.0,
+        "gap_noisy_minus_shuffled": -0.12873687328731576,
+        "same_product_pairs_median_score": 0.8795986622073578
+      },
+      {
+        "method": "tf-idf cosine (order-blind)",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.9258008873314002,
+        "shuffled_copy_mean_score": 1.0,
+        "gap_noisy_minus_shuffled": -0.07742664018736012,
+        "same_product_pairs_median_score": 0.9376996484568545
+      },
+      {
+        "method": "weighted jaccard, alpha=0.0",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.8684063250860693,
+        "shuffled_copy_mean_score": 1.0,
+        "gap_noisy_minus_shuffled": -0.13694517761493297,
+        "same_product_pairs_median_score": 0.8795986622073578
+      },
+      {
+        "method": "weighted jaccard, alpha=0.25",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.873371694999338,
+        "shuffled_copy_mean_score": 0.7870908120217958,
+        "gap_noisy_minus_shuffled": 0.08083353519313285,
+        "same_product_pairs_median_score": 0.8116929055866664
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.8807675991644335,
+        "shuffled_copy_mean_score": 0.597069449288133,
+        "gap_noisy_minus_shuffled": 0.2782329108010718,
+        "same_product_pairs_median_score": 0.8064118411307347
+      },
+      {
+        "method": "weighted jaccard, alpha=0.75",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.8904437921567061,
+        "shuffled_copy_mean_score": 0.4367472231324181,
+        "gap_noisy_minus_shuffled": 0.4482426369997613,
+        "same_product_pairs_median_score": 0.7930472517841425
+      },
+      {
+        "method": "weighted jaccard, alpha=1.0",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.9018432420148785,
+        "shuffled_copy_mean_score": 0.3103167748698783,
+        "gap_noisy_minus_shuffled": 0.5860430976749218,
+        "same_product_pairs_median_score": 0.7646456962263537
+      },
+      {
+        "method": "weighted jaccard, alpha=1.5",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.9260349390520096,
+        "shuffled_copy_mean_score": 0.15350276946783925,
+        "gap_noisy_minus_shuffled": 0.7666191623864004,
+        "same_product_pairs_median_score": 0.7326157956693525
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5, no idf",
+        "noisy_copy_found_first": 1.0,
+        "noisy_copy_mrr": 1.0,
+        "noisy_copy_mean_score": 0.8928363528409647,
+        "shuffled_copy_mean_score": 0.597069449288133,
+        "gap_noisy_minus_shuffled": 0.29077941486076686,
+        "same_product_pairs_median_score": 0.8064118411307347
+      }
+    ],
+    "meta": {
+      "n_noisy_samples": 500,
+      "n_shuffle_samples": 150,
+      "n_same_product_pairs": 14,
+      "seed": 7
+    },
+    "hand_label_auc": [
+      {
+        "method": "jaccard (order-blind)",
+        "auc_dupe_vs_rest": 0.7045454545454545,
+        "auc_dupe_or_similar_vs_different": 0.693390452876377,
+        "n_pairs": 62
+      },
+      {
+        "method": "tf-idf cosine (order-blind)",
+        "auc_dupe_vs_rest": 0.773989898989899,
+        "auc_dupe_or_similar_vs_different": 0.7123623011015912,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=0.0",
+        "auc_dupe_vs_rest": 0.7525252525252525,
+        "auc_dupe_or_similar_vs_different": 0.7099143206854345,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=0.25",
+        "auc_dupe_vs_rest": 0.8106060606060606,
+        "auc_dupe_or_similar_vs_different": 0.7870257037943696,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5",
+        "auc_dupe_vs_rest": 0.8686868686868686,
+        "auc_dupe_or_similar_vs_different": 0.8739290085679314,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=0.75",
+        "auc_dupe_vs_rest": 0.9015151515151515,
+        "auc_dupe_or_similar_vs_different": 0.9008567931456548,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=1.0",
+        "auc_dupe_vs_rest": 0.8914141414141414,
+        "auc_dupe_or_similar_vs_different": 0.8714810281517748,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=1.5",
+        "auc_dupe_vs_rest": 0.8573232323232322,
+        "auc_dupe_or_similar_vs_different": 0.8176254589963281,
+        "n_pairs": 62
+      },
+      {
+        "method": "weighted jaccard, alpha=0.5, no idf",
+        "auc_dupe_vs_rest": 0.8295454545454546,
+        "auc_dupe_or_similar_vs_different": 0.8567931456548348,
+        "n_pairs": 62
+      }
+    ],
+    "n_hand_labels": 62,
+    "hand_label_counts": {
+      "similar": 25,
+      "different": 19,
+      "dupe": 18
+    }
+  },
+  "stats": {
+    "similarity_vs_price": {
+      "n_pairs": 191394,
+      "spearman_rho": -0.04961265581929579,
+      "perm_p_value": 0.002,
+      "n_perm": 999,
+      "median_price_ratio_all_pairs": 1.909090909090909,
+      "median_price_ratio_dupe_pairs": 2.1337126600284497,
+      "n_dupe_level_pairs": 9
+    },
+    "price_drivers_r2": [
+      {
+        "model": "product type only",
+        "cv_r2_mean": 0.5540607694516358,
+        "cv_r2_sd": 0.039323856628192454,
+        "n_products": 1594
+      },
+      {
+        "model": "type + formula (ingredients, actives, list length)",
+        "cv_r2_mean": 0.7491069619704376,
+        "cv_r2_sd": 0.031657301548028635,
+        "n_products": 1594
+      },
+      {
+        "model": "type + brand",
+        "cv_r2_mean": 0.8035260789681944,
+        "cv_r2_sd": 0.02481132497299359,
+        "n_products": 1594
+      },
+      {
+        "model": "type + brand + formula",
+        "cv_r2_mean": 0.8323331096663509,
+        "cv_r2_sd": 0.021449417261773105,
+        "n_products": 1594
+      }
+    ],
+    "active_premiums": [
+      {
+        "active": "octocrylene",
+        "n_products": 47,
+        "premium_pct": 45.36304604044564,
+        "ci_low_pct": -4.941549465942552,
+        "ci_high_pct": 122.2886554056142,
+        "p_value": 0.08432752829883583,
+        "p_holm": 1.0
+      },
+      {
+        "active": "peptides",
+        "n_products": 316,
+        "premium_pct": 32.0072761588319,
+        "ci_low_pct": 19.680858134953468,
+        "ci_high_pct": 45.60324207589191,
+        "p_value": 2.8237360038477993e-08,
+        "p_holm": 5.647472007695599e-07
+      },
+      {
+        "active": "retinoid",
+        "n_products": 99,
+        "premium_pct": 31.023132785218436,
+        "ci_low_pct": 14.763840363635836,
+        "ci_high_pct": 49.585978218035926,
+        "p_value": 6.415587774882624e-05,
+        "p_holm": 0.0011548057994788725
+      },
+      {
+        "active": "resveratrol",
+        "n_products": 27,
+        "premium_pct": 27.067236235626453,
+        "ci_low_pct": -8.316665495395794,
+        "ci_high_pct": 76.10706037038463,
+        "p_value": 0.1502832206944653,
+        "p_holm": 1.0
+      },
+      {
+        "active": "vitamin c",
+        "n_products": 344,
+        "premium_pct": 17.30222603101736,
+        "ci_low_pct": 7.259060378678401,
+        "ci_high_pct": 28.285780084711092,
+        "p_value": 0.00047501337061719155,
+        "p_holm": 0.008075227300492257
+      },
+      {
+        "active": "homosalate",
+        "n_products": 48,
+        "premium_pct": 14.652326118337209,
+        "ci_low_pct": -24.057707505512557,
+        "ci_high_pct": 73.09400931371329,
+        "p_value": 0.5153174025854796,
+        "p_holm": 1.0
+      },
+      {
+        "active": "pha",
+        "n_products": 35,
+        "premium_pct": 14.169961158365204,
+        "ci_low_pct": -6.0738603184545745,
+        "ci_high_pct": 38.77691636318455,
+        "p_value": 0.18327893308029952,
+        "p_holm": 1.0
+      },
+      {
+        "active": "titanium dioxide",
+        "n_products": 31,
+        "premium_pct": 13.547536520851999,
+        "ci_low_pct": -9.933097042235305,
+        "ci_high_pct": 43.14962129873819,
+        "p_value": 0.2824285160714005,
+        "p_holm": 1.0
+      },
+      {
+        "active": "urea",
+        "n_products": 63,
+        "premium_pct": 11.696481527804291,
+        "ci_low_pct": -11.016175935422423,
+        "ci_high_pct": 40.20642646956748,
+        "p_value": 0.3402438552469008,
+        "p_holm": 1.0
+      },
+      {
+        "active": "aha",
+        "n_products": 112,
+        "premium_pct": 10.661485841075152,
+        "ci_low_pct": -3.8077196572276444,
+        "ci_high_pct": 27.30714361814801,
+        "p_value": 0.1564915487454037,
+        "p_holm": 1.0
+      },
+      {
+        "active": "ceramides",
+        "n_products": 152,
+        "premium_pct": 3.7344202193615477,
+        "ci_low_pct": -6.372815794547269,
+        "ci_high_pct": 14.9327519519741,
+        "p_value": 0.483315447622511,
+        "p_holm": 1.0
+      },
+      {
+        "active": "ferulic acid",
+        "n_products": 35,
+        "premium_pct": 3.3617382856498748,
+        "ci_low_pct": -17.269696586962652,
+        "ci_high_pct": 29.13827824481976,
+        "p_value": 0.7710006990961307,
+        "p_holm": 1.0
+      },
+      {
+        "active": "caffeine",
+        "n_products": 223,
+        "premium_pct": 1.5498078979068266,
+        "ci_low_pct": -9.677991748839231,
+        "ci_high_pct": 14.173319258202508,
+        "p_value": 0.796978092136615,
+        "p_holm": 1.0
+      },
+      {
+        "active": "niacinamide",
+        "n_products": 239,
+        "premium_pct": 0.23873188966879152,
+        "ci_low_pct": -9.000665948515975,
+        "ci_high_pct": 10.416229696408891,
+        "p_value": 0.9614544633033082,
+        "p_holm": 1.0
+      },
+      {
+        "active": "zinc oxide",
+        "n_products": 53,
+        "premium_pct": -5.081109918384465,
+        "ci_low_pct": -25.90226912131098,
+        "ci_high_pct": 21.590709829915035,
+        "p_value": 0.679805749650108,
+        "p_holm": 1.0
+      },
+      {
+        "active": "bakuchiol",
+        "n_products": 48,
+        "premium_pct": -8.042020574771382,
+        "ci_low_pct": -23.423916802139352,
+        "ci_high_pct": 10.429648877719272,
+        "p_value": 0.36934804053824244,
+        "p_holm": 1.0
+      },
+      {
+        "active": "avobenzone",
+        "n_products": 61,
+        "premium_pct": -17.649853656745265,
+        "ci_low_pct": -47.10964291048617,
+        "ci_high_pct": 28.21896042936714,
+        "p_value": 0.38999773507947344,
+        "p_holm": 1.0
+      },
+      {
+        "active": "self-tan (dha)",
+        "n_products": 39,
+        "premium_pct": -34.36008422757025,
+        "ci_low_pct": -82.01112565407428,
+        "ci_high_pct": 139.5146277503195,
+        "p_value": 0.5238402864314397,
+        "p_holm": 1.0
+      },
+      {
+        "active": "octisalate",
+        "n_products": 62,
+        "premium_pct": -35.05340699469946,
+        "ci_low_pct": -53.79886879283987,
+        "ci_high_pct": -8.702236659901317,
+        "p_value": 0.01299409554527143,
+        "p_holm": 0.20790552872434287
+      },
+      {
+        "active": "bha",
+        "n_products": 69,
+        "premium_pct": -39.103675750929895,
+        "ci_low_pct": -49.930430053204475,
+        "ci_high_pct": -25.935806698790703,
+        "p_value": 6.835531662685099e-07,
+        "p_holm": 1.2987510159101688e-05
+      }
+    ]
+  }
+}
