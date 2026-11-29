@@ -89,9 +89,15 @@ All in `data/processed/<category>/`, where category is `skincare` or `makeup`.
 
 Charts are in `reports/figures/<category>/`, and the dashboard is `reports/dashboard.html`.
 
-`data/processed/tableau/` stacks both categories into three files (`products.csv`, `dupe_pairs.csv`, `ingredients.csv`) with a `category` column, unit prices for both sides of each pair, and the popularity rank. [TABLEAU.md](TABLEAU.md) is a step-by-step build guide.
+**Dashboard-ready files.** `data/processed/tableau/` stacks both categories into three files that load straight into Tableau or Power BI:
 
-**Joining the per-category files yourself:** load `products_clean.csv` as the main table and join `ingredients_long.csv` on `product_id`. Join `dupe_pairs.csv` twice, once on `a_id` and once on `b_id`. Good starting views: a scatter of `map_x` and `map_y` colored by `product_type` (the formula map), a bar chart of `savings_pct` by pair, and a filter on `ingredient` to see which products contain it and how high up.
+| File | What it supports |
+|---|---|
+| `products.csv` | The formula map (`map_x`, `map_y`) and price per 100 mL or g by product type |
+| `dupe_pairs.csv` | Popular products vs. their dupes (unit prices for both sides, `popularity_rank`), savings by product type, and a searchable list of every match |
+| `ingredients.csv` | Which products contain an ingredient, and how high up the label it sits |
+
+They join on `product_id` (`a_id` and `b_id` in the pairs file).
 
 ## More charts
 

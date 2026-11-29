@@ -93,7 +93,7 @@ Kiehl's Since 1851 | Clearly Corrective Dark Spot Correcting Serum
 ## Files
 
 - `reports/dashboard.html`: a dashboard you open in any browser, with a searchable table of every match
-- `data/processed/tableau/`: both categories in three tidy CSVs, ready for Tableau or Power BI ([build guide](docs/TABLEAU.md))
+- `data/processed/tableau/`: both categories in three tidy CSVs, ready for Tableau or Power BI: products, dupe pairs (with unit prices for both sides) and ingredients by label position
 - `data/processed/<category>/`: per-category outputs, including every dupe pair and the numbers behind this README
 - `data/labels/`: the hand-checked pairs, with a reason for each
 - `docs/METHODS.md`: every cleaning step, model and stat
